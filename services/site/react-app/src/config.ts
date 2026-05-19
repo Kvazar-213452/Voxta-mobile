@@ -3,4 +3,3 @@ export default class Config {
 }
 
 // wss://dddddddddd-production.up.railway.app
-// wss://dddddddddd-production-5f95.up.railway.app

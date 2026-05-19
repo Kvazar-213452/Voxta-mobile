@@ -231,7 +231,7 @@ class _SettingsScreenWidgetState extends State<SettingsScreenWidget>
       case 'strong':
         return 'Сильне';
       case 'hyper':
-        return 'Гіпер сильне';
+        return 'Гіпер сильне РОЗРОБЛЯЄТЬСЯ';
       default:
         return 'Середнє';
     }
