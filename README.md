@@ -1,5 +1,7 @@
 # Voxta mobile version
 
+<img src="docs/screenshot.png" alt="Voxta mobile login screen" width="300">
+
 Voxta is a messaging platform that enables users to send files, photos, and text messages in a convenient and fast format. Built with a microservices architecture, it ensures scalability, stability, and ease of updating individual components.
 
 ## Tech Stack
