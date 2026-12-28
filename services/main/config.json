@@ -13,12 +13,12 @@
     "DB_MONGODB_URI": "mongodb://localhost:27017/messenger"
   },
   "GLOBAL_KEY": {
-    "SECRET_KEY": "your_secret_key"
+    "SECRET_KEY": ""
   },
   "API_CHAT": {
     "PORT": "3010",
     "API": "0.0.0.0",
-    "SECRET_KEY": "your_secret_key"
+    "SECRET_KEY": ""
   },
   "API_SITE": {
     "PORT": "3011",
@@ -34,9 +34,9 @@
     "API": "0.0.0.0",
     "ID_CHAT_MAIN": "8htobVIkTB4m3J1",
     "AVATAR": "http://localhost:3004/avatars/306d4102-f22b-452c-9f3b-c14b7661b0f8.jpg",
-    "SECRET_KEY": "your_secret_key",
+    "SECRET_KEY": "",
     "SENDER_EMAIL": "articlestudio6@gmail.com",
-    "SENDER_PASSWORD": "ramxedxyqubhvqjx"
+    "SENDER_PASSWORD": ""
   },
   "API_DATA": {
     "PORT": "3004",
